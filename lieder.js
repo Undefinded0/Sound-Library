@@ -21,13 +21,15 @@ window.KONZERT = {
   },
 
   lieder: [
-    { titel: "A Childhood Remembered", info: "Rossano Galante",  datei: "audio/A Childhood Remembered - Rossano Galante.mp3" },
+     
+    { titel: "Dramatic Tales",         info: "Markus Götz",      datei: "audio/Dramatic Tales - Markus Götz.mp3" },
     { titel: "Adventure",              info: "Markus Götz",      datei: "audio/Adventure - Markus Götz.mp3" },
     { titel: "Dance With The Devil",   info: "Fritz Neuböck",    datei: "audio/Dance With The Devil -  Fritz Neuböck.mp3" },
-    { titel: "Dramatic Tales",         info: "Markus Götz",      datei: "audio/Dramatic Tales - Markus Götz.mp3" },
-    { titel: "Ehrenwort",              info: "Fäaschtbänkler",   datei: "audio/Ehrenwort - Fäaschtbänkler.mp3" },
-    { titel: "Heublumen Polka",        info: "Kurt Gäble",       datei: "audio/Heublumen Polka - Kurt Gäble.mp3" },
+    { titel: "A Childhood Remembered", info: "Rossano Galante",  datei: "audio/A Childhood Remembered - Rossano Galante.mp3" },
     { titel: "Rapunzel",               info: "Bert Appermont",   datei: "audio/Rapunzel – Bert Appermont.mp3" },
-    { titel: "The Greatest Showman",   info: "Paul Murtha",      datei: "audio/The Greates Showman - Paul Murtha.mp3" }
+    { titel: "The Greatest Showman",   info: "Paul Murtha",      datei: "audio/The Greates Showman - Paul Murtha.mp3" },
+    { titel: "Ehrenwort",              info: "Fäaschtbänkler",   datei: "audio/Ehrenwort - Fäaschtbänkler.mp3" },
+    { titel: "Heublumen Polka",        info: "Kurt Gäble",       datei: "audio/Heublumen Polka - Kurt Gäble.mp3" }
+    
   ]
 };
